@@ -2,4 +2,4 @@
 
 My Blog
 
-[texlive](./texlive/texlive的使用教程.md)
+[texlive使用教程](./texlive/texlive使用教程.md)
